@@ -10,6 +10,17 @@ Prompting guides: **https://lab.it-unit.cl/guias/**
 No authentication, no API key, and no LLM calls. The tools calculate and return
 structured results; they do not store the submitted data.
 
+## Registry and directories
+
+- **Official MCP Registry**: [`cl.it-unit/itunit-lab-mcp`](https://registry.modelcontextprotocol.io/) — active, version 1.0.0.
+- **MCP.directory**: submitted for review.
+- **Awesome MCP Servers** (`mcpservers.org`): submitted for review.
+- **Kiro Registry**: submitted for review.
+
+The registry manifest is in [`server.json`](server.json). The server metadata
+is published under the `cl.it-unit` namespace, verified with an HTTP proof file
+at `https://it-unit.cl/.well-known/mcp-registry-auth`.
+
 ## Connect
 
 ```json
