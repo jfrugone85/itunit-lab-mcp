@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.jfrugone85/itunit-lab-mcp",
+  "name": "cl.it-unit/itunit-lab-mcp",
   "title": "IT Unit Lab MCP",
   "description": "23 free Spanish calculation tools for AI agents: VAT, grades, BMI, loans, units and more.",
   "repository": {
