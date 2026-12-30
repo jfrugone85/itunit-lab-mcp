@@ -1,0 +1,5 @@
+DirectoryIndex index.php
+RewriteEngine On
+# El código y las dependencias no se sirven directamente.
+RewriteRule ^(?:vendor|src|sessions)/ - [F,L]
+RewriteRule ^composer\.(json|lock)$ - [F,L]
